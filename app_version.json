@@ -1,17 +1,17 @@
 {
- "version": "0.117",
+ "version": "0.118",
  "size": 25653941,
- "sha256": "eb60c03f2ef5cfb704cf5773019120de947bff6418a591149b4f50f4bf178203",
- "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk",
- "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk",
+ "sha256": "1bd8c3a90b7f768a062484a0864b66017439b71df689233e41b70bc00ddc3619",
+ "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk",
+ "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk",
  "apk_urls": [
-  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk",
-  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk",
-  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk",
-  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk"
+  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk",
+  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk",
+  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk",
+  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk"
  ],
  "repo": "https://github.com/ppgs5/SDGGE-Helper",
  "mirror_page": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper",
- "note": "· 机体技能计入计算：单位技能的「攻击力提升%」与「必定发动爆击」现在生效（死亡骑士(EX)：攻击+10%、必定爆击）\n· 武器成长/特性改用 Override 模式：修复 EX/特殊武器「没有升级数值、没有武器特性」的问题\n· 11-30 版本数据：机体 +25、机师 +17、武器 +110、战舰 +2\nv0.117 更新包（25.7 MB），下载完成后弹系统安装界面。",
- "updated_at": 1796030172
+ "note": "· 修复组队「更新」变慢：不再把 80MB 整库复制给每个工作线程，改为「基础库 + 补丁 SQL 重放」\n  真机上并行计算恢复，更新耗时回到数秒级（之前退回主线程分片 30s+）\n· 机体技能的攻击力%与必定爆击、武器 Override 成长/特性均已生效\nv0.118 更新包（25.7 MB），下载完成后弹系统安装界面。",
+ "updated_at": 1796060770
 }
