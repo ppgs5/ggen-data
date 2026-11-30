@@ -1,7 +1,7 @@
 {
  "version": "v2026.11.01b",
- "built_at": 1796021701,
- "db_sha256": "2413547f3873f572151d630c13e2a420eb6895f06116b26331c91456746ae81a",
+ "built_at": 1796030134,
+ "db_sha256": "a86845e2b076786c728028076ee78c9363b7c5f55ebac7f5b5528eb808b24616",
  "db_size": 81838080,
  "db_url": "https://raw.githubusercontent.com/ppgs5/ggen-data/main/ggen.db",
  "patch_url_base": "https://raw.githubusercontent.com/ppgs5/ggen-data/main/patches/",
@@ -1606,6 +1606,14 @@
    "file": "p_1796021701.sql",
    "size": 172490,
    "sha256": "b5cb5501d7a7047747968267ad7ae13a877551e0348a58c630c0430c3606979a"
+  },
+  {
+   "built_at": 1796030134,
+   "from_built_at": 1796021701,
+   "to": "v2026.11.01b",
+   "file": "p_1796030134.sql",
+   "size": 12494,
+   "sha256": "eac6daa4081ea3093f6d470109f68d6c8c065c2c3ca6cf8887f4eb389898cc26"
   }
  ],
  "counts": {
