@@ -1,17 +1,17 @@
 {
- "version": "0.115",
- "size": 25416373,
- "sha256": "f7d8d16e7ef935b89ab74192b2d7704d4ec0d5b55f36ab196dd05f914f93efb2",
- "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.115/SDGGE-Helper-v0.115.apk",
- "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.115/SDGGE-Helper-v0.115.apk",
+ "version": "0.116",
+ "size": 25633461,
+ "sha256": "5844ac6b2b42c7a40dd327c62d7c83125f746034b384c95a8e9500274026f506",
+ "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk",
+ "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk",
  "apk_urls": [
-  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.115/SDGGE-Helper-v0.115.apk",
-  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.115/SDGGE-Helper-v0.115.apk",
-  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.115/SDGGE-Helper-v0.115.apk",
-  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.115/SDGGE-Helper-v0.115.apk"
+  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk",
+  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk",
+  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk",
+  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk"
  ],
  "repo": "https://github.com/ppgs5/SDGGE-Helper",
  "mirror_page": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper",
- "note": "· 特性列表显示加成驾驶员名字\n· 移动6/7 特性改为按条件校验驾驶员：原先误把「需搭乘指定机体/标签」的移动加成当成通用（如达里尔·洛伦兹的「再生精神感应装置」条件），现按同系列有效驾驶员标注（索莉丝·阿尔摩尼亚 / 露娜·阿尔摩尼亚）\n· 补齐本次新机体/机师的特性行（盾/变形/支援/额外行动/移动6-7）\nv0.115 更新包（25.4 MB），下载完成后弹系统安装界面。",
- "updated_at": 1795168008
+ "note": "· 修复：点击「更新」后组队/计算列表变空\n  原因：并行计算的 Worker 拿到的是「未打补丁的基础库」，新机体与新标签/系列筛选在旧库里匹配不到 → 结果为空。\n  现在把打完补丁的库传给 Worker，更新后结果与首次显示一致。\n· 11-30 版本数据：机体 +25、机师 +17、武器 +110、战舰 +2，含能力/技能/标签/SSP/MAP形状/特性\nv0.116 更新包（25.6 MB），下载完成后弹系统安装界面。",
+ "updated_at": 1796018637
 }
