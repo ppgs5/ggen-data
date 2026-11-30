@@ -1,17 +1,17 @@
 {
- "version": "0.116",
- "size": 25633461,
- "sha256": "5844ac6b2b42c7a40dd327c62d7c83125f746034b384c95a8e9500274026f506",
- "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk",
- "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk",
+ "version": "0.117",
+ "size": 25653941,
+ "sha256": "eb60c03f2ef5cfb704cf5773019120de947bff6418a591149b4f50f4bf178203",
+ "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk",
+ "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk",
  "apk_urls": [
-  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk",
-  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk",
-  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk",
-  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.116/SDGGE-Helper-v0.116.apk"
+  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk",
+  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk",
+  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk",
+  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.117/SDGGE-Helper-v0.117.apk"
  ],
  "repo": "https://github.com/ppgs5/SDGGE-Helper",
  "mirror_page": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper",
- "note": "· 修复：点击「更新」后组队/计算列表变空\n  原因：并行计算的 Worker 拿到的是「未打补丁的基础库」，新机体与新标签/系列筛选在旧库里匹配不到 → 结果为空。\n  现在把打完补丁的库传给 Worker，更新后结果与首次显示一致。\n· 11-30 版本数据：机体 +25、机师 +17、武器 +110、战舰 +2，含能力/技能/标签/SSP/MAP形状/特性\nv0.116 更新包（25.6 MB），下载完成后弹系统安装界面。",
- "updated_at": 1796018637
+ "note": "· 机体技能计入计算：单位技能的「攻击力提升%」与「必定发动爆击」现在生效（死亡骑士(EX)：攻击+10%、必定爆击）\n· 武器成长/特性改用 Override 模式：修复 EX/特殊武器「没有升级数值、没有武器特性」的问题\n· 11-30 版本数据：机体 +25、机师 +17、武器 +110、战舰 +2\nv0.117 更新包（25.7 MB），下载完成后弹系统安装界面。",
+ "updated_at": 1796030172
 }
