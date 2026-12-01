@@ -1,17 +1,17 @@
 {
- "version": "0.121",
+ "version": "0.122",
  "size": 26157265,
- "sha256": "31523c201bc19989aca10a7123d93100aebd87d77ad218d29338f4fe44bbef41",
- "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.121/SDGGE-Helper-v0.121.apk",
- "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.121/SDGGE-Helper-v0.121.apk",
+ "sha256": "b1f9e8a38b91ea823676c51efe098d0da739a5be9038747daa785c8eb2897407",
+ "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk",
+ "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk",
  "apk_urls": [
-  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.121/SDGGE-Helper-v0.121.apk",
-  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.121/SDGGE-Helper-v0.121.apk",
-  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.121/SDGGE-Helper-v0.121.apk",
-  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.121/SDGGE-Helper-v0.121.apk"
+  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk",
+  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk",
+  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk",
+  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk"
  ],
  "repo": "https://github.com/ppgs5/SDGGE-Helper",
  "mirror_page": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper",
- "note": "· 计算 / 排行 / 组队 的机体头像左上角新增「限」标记（限定机体）\n· 头像修正：11 个旧截图裁切版 + 7 个原本缺失的支援人员头像，全部替换为站点正式图\nv0.121 更新包（26.2 MB），下载完成后弹系统安装界面。",
- "updated_at": 1796106525
+ "note": "· 组队新增「暴击」开关（在「机技」右边）\n    关 = 旧口径：完全不计暴击（只有必暴/100%暴击照算）\n    开 = 与排行「暴击」同口径：暴击率>0 的驾驶员按暴击计算\n  开起来后，组队与排行在相同设置下数值完全一致（实测 须佐之男EX 206,628 = 206,628）\n· 排行里必暴机体直接显示「必暴」，不再只显示「可暴击 xx%」（避免被误认为没算暴击）\nv0.122 更新包（26.2 MB），下载完成后弹系统安装界面。",
+ "updated_at": 1796118246
 }
