@@ -1,17 +1,17 @@
 {
- "version": "0.119",
- "size": 25653941,
- "sha256": "f872a1df77963abfe225d618587c82c1a1e01d1b83231153d11130eb0c173879",
- "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk",
- "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk",
+ "version": "0.120",
+ "size": 26070661,
+ "sha256": "1871acc425d0caea98fe78b5db4382761ed2d459429bc3b9cba94913a6ca8926",
+ "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.120/SDGGE-Helper-v0.120.apk",
+ "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.120/SDGGE-Helper-v0.120.apk",
  "apk_urls": [
-  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk",
-  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk",
-  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk",
-  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk"
+  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.120/SDGGE-Helper-v0.120.apk",
+  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.120/SDGGE-Helper-v0.120.apk",
+  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.120/SDGGE-Helper-v0.120.apk",
+  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.120/SDGGE-Helper-v0.120.apk"
  ],
  "repo": "https://github.com/ppgs5/SDGGE-Helper",
  "mirror_page": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper",
- "note": "· 修复多线程结果串台：并行任务令牌改为每次调用唯一（与启动预热撞号会把别的任务结果当成自己的 → 点更新后 UR 消失/榜单错乱）\n· 结果校验：库指纹 + 口径指纹，不一致先重建线程池重试对齐，连续两次才回退单线程\n· 机体技能必爆改为缓存，分片计算更快\nv0.119 更新包（25.7 MB），下载完成后弹系统安装界面。",
- "updated_at": 1796095720
+ "note": "· 新增「限定」标记：31 台限定机体、31 名限定机师、7 个限定支援人员\n  （判定：卡池限定标记；机师=限定机体的原配机师，SD 机体按同名绑定）\n· 图鉴 机体 / 驾驶员 / 战舰 增加「限定」筛选；列表与计算页显示「限定」角标\nv0.120 更新包（26.1 MB），下载完成后弹系统安装界面。",
+ "updated_at": 1796102203
 }
