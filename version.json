@@ -1803,7 +1803,64 @@
    "to": "v2026.11.01b",
    "file": "p_1796102110.sql",
    "size": 1033,
-   "sha256": "bbe2c11339df192cab2e7fd413360235712ed4b6734e6569bdfc93eee762fec7"
+   "sha256": "bbe2c11339df192cab2e7fd413360235712ed4b6734e6569bdfc93eee762fec7",
+   "images": [
+    {
+     "file": "thumb/thum_g0990c00400.webp",
+     "sha256": "c46d5ecb4a3e46603f43d93ea1863d893901d0fe1b3ff2abca8e38dc40d821dd",
+     "size": 15986
+    },
+    {
+     "file": "thumb/thum_g0990u00550.webp",
+     "sha256": "4600454e6065f00ec8bcaaa58b3d5e67a519c10c336612a67607b34b1d4dc904",
+     "size": 8008
+    },
+    {
+     "file": "thumb/thum_g1250c00301.webp",
+     "sha256": "0650d108a52f750d22f27c5f6129ca09c91252ca7cd2fd33a3657af3d3ebda9a",
+     "size": 16838
+    },
+    {
+     "file": "thumb/thum_g1250u01550.webp",
+     "sha256": "1711e5ac007a14f33b65e05c79be7fb4f50daa6a1b6394398c98610ea06de141",
+     "size": 8800
+    },
+    {
+     "file": "thumb/thum_g3000u04300.webp",
+     "sha256": "34e7b866ec29ef1c27bbc5b3d3e6987e255c6f3a991f03529e1d8d057b237683",
+     "size": 8174
+    },
+    {
+     "file": "thumb/thum_g3000u04500.webp",
+     "sha256": "bf33d9239a268ab9bd1720d808219bfbe1e4afd6baada3d03c41327b1d16e1bc",
+     "size": 8058
+    },
+    {
+     "file": "thumb/thum_g3300u06700.webp",
+     "sha256": "687b151b7ed4a3e58bd429d0f2458efaf82d9850cd67a7590b3f59e4b2195fee",
+     "size": 8078
+    },
+    {
+     "file": "thumb/thum_g3300u06900.webp",
+     "sha256": "6ccca8c260b71325e998203a40ca59db1c488abc804766b15221c20df99e17e2",
+     "size": 7546
+    },
+    {
+     "file": "thumb/thum_g5100c00100.webp",
+     "sha256": "e2f84d0f308eea7c7a82e75974714306363066aca7e7088401d5a0b386ae6072",
+     "size": 13184
+    },
+    {
+     "file": "thumb/thum_g5100u00100.webp",
+     "sha256": "9550c02ff1bbcdd9098bdb1d055b992dcda8c48d6ec4a63e57335d5f24c0eda8",
+     "size": 8402
+    },
+    {
+     "file": "thumb/thum_g8500u03100.webp",
+     "sha256": "b4e5c7e0ad2c01c3e36e575289b9d0726fecc88bb17a7568ceb31b9d342a4c8f",
+     "size": 7276
+    }
+   ]
   }
  ],
  "counts": {
