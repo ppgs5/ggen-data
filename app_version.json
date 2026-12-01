@@ -1,17 +1,17 @@
 {
- "version": "0.118",
+ "version": "0.119",
  "size": 25653941,
- "sha256": "1bd8c3a90b7f768a062484a0864b66017439b71df689233e41b70bc00ddc3619",
- "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk",
- "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk",
+ "sha256": "f872a1df77963abfe225d618587c82c1a1e01d1b83231153d11130eb0c173879",
+ "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk",
+ "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk",
  "apk_urls": [
-  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk",
-  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk",
-  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk",
-  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.118/SDGGE-Helper-v0.118.apk"
+  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk",
+  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk",
+  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk",
+  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.119/SDGGE-Helper-v0.119.apk"
  ],
  "repo": "https://github.com/ppgs5/SDGGE-Helper",
  "mirror_page": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper",
- "note": "· 修复组队「更新」变慢：不再把 80MB 整库复制给每个工作线程，改为「基础库 + 补丁 SQL 重放」\n  真机上并行计算恢复，更新耗时回到数秒级（之前退回主线程分片 30s+）\n· 机体技能的攻击力%与必定爆击、武器 Override 成长/特性均已生效\nv0.118 更新包（25.7 MB），下载完成后弹系统安装界面。",
- "updated_at": 1796060770
+ "note": "· 修复多线程结果串台：并行任务令牌改为每次调用唯一（与启动预热撞号会把别的任务结果当成自己的 → 点更新后 UR 消失/榜单错乱）\n· 结果校验：库指纹 + 口径指纹，不一致先重建线程池重试对齐，连续两次才回退单线程\n· 机体技能必爆改为缓存，分片计算更快\nv0.119 更新包（25.7 MB），下载完成后弹系统安装界面。",
+ "updated_at": 1796095720
 }
