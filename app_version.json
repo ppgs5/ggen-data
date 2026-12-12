@@ -1,17 +1,17 @@
 {
- "version": "0.122",
- "size": 26157265,
- "sha256": "b1f9e8a38b91ea823676c51efe098d0da739a5be9038747daa785c8eb2897407",
- "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk",
- "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk",
+ "version": "0.123",
+ "size": 26235341,
+ "sha256": "683f39bf9a8f2be4f2f72a3a41ae5686c01559076025155cf55533dcf46836be",
+ "apk_url": "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.123/SDGGE-Helper-v0.123.apk",
+ "apk_mirror": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.123/SDGGE-Helper-v0.123.apk",
  "apk_urls": [
-  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk",
-  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk",
-  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk",
-  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.122/SDGGE-Helper-v0.122.apk"
+  "https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.123/SDGGE-Helper-v0.123.apk",
+  "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.123/SDGGE-Helper-v0.123.apk",
+  "https://ghproxy.net/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.123/SDGGE-Helper-v0.123.apk",
+  "https://gh.llkk.cc/https://github.com/ppgs5/SDGGE-Helper/releases/download/v0.123/SDGGE-Helper-v0.123.apk"
  ],
  "repo": "https://github.com/ppgs5/SDGGE-Helper",
  "mirror_page": "https://gh-proxy.com/https://github.com/ppgs5/SDGGE-Helper",
- "note": "· 组队新增「暴击」开关（在「机技」右边）\n    关 = 旧口径：完全不计暴击（只有必暴/100%暴击照算）\n    开 = 与排行「暴击」同口径：暴击率>0 的驾驶员按暴击计算\n  开起来后，组队与排行在相同设置下数值完全一致（实测 须佐之男EX 206,628 = 206,628）\n· 排行里必暴机体直接显示「必暴」，不再只显示「可暴击 xx%」（避免被误认为没算暴击）\nv0.122 更新包（26.2 MB），下载完成后弹系统安装界面。",
- "updated_at": 1796118246
+ "note": "· 修正能力条件判定：同一条件组里多个标签按「A」&「B」同时满足（此前被当成任一命中，还会重复计数）\n· 特性页条件文案与游戏一致：毕许·多纳修「自动额外行动」=「地面用」&「吉翁公国军」\n· 支援人员作用范围补全：沛鲁杰博士＆葛兰夏丽欧 等 6 个支援人员现在能看到作用标签/系列\n· 顺带修复：射程被动描述缺失导致「再生高达(EX)」等组合在 6+ 射程筛选中漏掉\nv0.123 更新包（26.2 MB），下载完成后弹系统安装界面。",
+ "updated_at": 1797052757
 }
