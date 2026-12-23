@@ -1,7 +1,7 @@
 {
- "version": "v2026.11.01b",
- "built_at": 1797431562,
- "db_sha256": "20c099844c644495174b68bcfc2905248ecb397a06f1d9eee929e12ab7c82946",
+ "version": "v2026.12.23",
+ "built_at": 1798016689,
+ "db_sha256": "7494551cf03fbda15b477709a82909e43531a1d0c2f74b5c7c3b90062b6825b4",
  "db_size": 81838080,
  "db_url": "https://raw.githubusercontent.com/ppgs5/ggen-data/main/ggen.db",
  "patch_url_base": "https://raw.githubusercontent.com/ppgs5/ggen-data/main/patches/",
@@ -1963,14 +1963,22 @@
    "file": "p_1797431562.sql",
    "size": 11541,
    "sha256": "a115e39f64e1e1417322b50c19b7fb424c9709c01edc93a2ec3ea3c734b654c6"
+  },
+  {
+   "built_at": 1798016689,
+   "from_built_at": 1797431562,
+   "to": "v2026.12.23",
+   "file": "p_1798016689.sql",
+   "size": 1238808,
+   "sha256": "31d41b49310614e2ea01ea63421f778e36320546238fc35b5a5f22af6075467a"
   }
  ],
  "counts": {
-  "tags": 125,
-  "series": 116,
-  "units": 1458,
-  "characters": 655,
-  "weapons": 5248,
+  "tags": 126,
+  "series": 117,
+  "units": 1524,
+  "characters": 692,
+  "weapons": 5525,
   "weapon_traits": 18991,
   "weapon_fx": 21355,
   "ssp_fx": 15163,
@@ -1983,12 +1991,12 @@
   "abilities": 632,
   "skills": 69,
   "effects": 50,
-  "supporters": 94,
+  "supporters": 99,
   "mods": 717,
-  "move6": 273,
-  "move7": 13,
-  "default_char": 194,
-  "features": 1700,
+  "move6": 304,
+  "move7": 42,
+  "default_char": 212,
+  "features": 1986,
   "char_series": 1468
  }
 }
